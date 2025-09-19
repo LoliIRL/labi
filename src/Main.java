@@ -1,3 +1,3 @@
 void main() {
-        System.out.println("Hello, kiselev maxim!");
+        System.out.println("Hello, Kiselev Maxim!");
     }
